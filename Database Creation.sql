@@ -30,78 +30,7 @@ VALUES ('Mia', 'Drake', 'miadrake@gmail.com', '6767042001', '2024-01-15', 'Polan
 
 select * from customers
 
-CREATE TABLE Employees (
-    employee_id INT AUTO_INCREMENT PRIMARY KEY,
-    first_name VARCHAR(50) NOT NULL,
-    last_name VARCHAR(50) NOT NULL,
-    email VARCHAR(100) NOT NULL UNIQUE,
-    job_role VARCHAR(20),
-    hire_date DATE,
-    salary decimal(10,2) 
 
-select * from EMPLOYEES 
-
-drop table employees
-
-select * from customers
-
-CREATE TABLE Orders (
-    order_id INT AUTO_INCREMENT PRIMARY KEY,
-    order_date DATE NOT NULL,
-    total_amount DECIMAL(10, 2),
-    o_status VARCHAR(20) DEFAULT 'Pending',
-     customer_id INT,
-    FOREIGN KEY (customer_id) REFERENCES Customers(customer_id)
-    );
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (109,1, '2025-10-01', 30.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (122,2, '2025-01-20', 25.00, 'Completed');
-
-select * from customers
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (144,3, '2024-01-20', 50.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (156,4, '2025-01-20', 59.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (129,5, '2025-01-01', 45.00, 'Completed');
-
-select * from orders
-
-drop table orders
-
-select * form orders
-
-CREATE TABLE Orders (
-    order_id INT AUTO_INCREMENT PRIMARY KEY,
-    order_date DATE NOT NULL,
-    total_amount DECIMAL(10, 2),
-    o_status VARCHAR(20) DEFAULT 'Pending',
-     customer_id INT,
-    FOREIGN KEY (customer_id) REFERENCES Customers(customer_id)
-    );
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (109,1, '2025-10-01', 30.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (122,2, '2025-01-20', 25.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (144,3, '2024-01-20', 50.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (156,4, '2025-01-20', 59.00, 'Completed');
-
-INSERT INTO Orders (order_id,customer_id, order_date, total_amount, o_status)
-VALUES (129,5, '2025-01-01', 45.00, 'Completed');
-
-select * from orders
 
 create table menu_items (
 item_id INT AUTO_INCREMENT PRIMARY key,
@@ -130,18 +59,8 @@ VALUES (6,'Green Tea','Tea',2.50);
 
 select * from menu_items
 
-drop table orders
 
-CREATE TABLE Orders (
-    order_id INT AUTO_INCREMENT PRIMARY KEY,
-    order_date DATE NOT NULL,
-    total_amount DECIMAL(10, 2),
-    o_status VARCHAR(20) DEFAULT 'Pending',
-     customer_id INT,
-    FOREIGN KEY (customer_id) REFERENCES Customers(customer_id)
-    );
 
-drop table orders
 
 CREATE TABLE Orders (
     order_id INT AUTO_INCREMENT PRIMARY KEY,
@@ -208,7 +127,7 @@ values (7,101,4,1,3.50);
 insert into order_details(order_detail_id , order_id ,item_id , quantity , price_each)
 values (8,103,5,1,5.50);
 
-use gisma
+
 
 
 
